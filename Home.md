@@ -1,0 +1,1 @@
+Welcome to the King`s wiki.
